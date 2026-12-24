@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="bn" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>JL NIVA Ceramic Heater | M Varieties Shop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #07090e;
+      --surface-dark: #10141f;
+      --border-dark: #1e2538;
+      --gold: #d4af37;
+      --gold-light: #f3d266;
+      --gold-dark: #b48a28;
+      --bg-light: #f4f5f8;
+      --card-white: #ffffff;
+      --text-dark: #0f172a;
+      --text-muted-dark: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+    body {
+      font-family: 'Plus Jakarta Sans', 'Hind Siliguri', sans-serif;
+      background-color: var(--bg-light);
+      color: var(--text-dark);
+      line-height: 1.5;
+    }
+    .top-bar {
+      background: linear-gradient(90deg, #120f07, #221b0b, #120f07);
+      border-bottom: 1px solid rgba(212, 175, 55, 0.25);
+      color: var(--gold-light);
+      text-align: center;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 8px 10px;
+      letter-spacing: 0.35px;
+    }
+    header {
+      background: rgba(7, 9, 14, 0.96);
+      border-bottom: 1px solid var(--border-dark);
+      padding: 12px 14px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .header-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .brand-text h1 { font-size: 18px; font-weight: 800; color: #fff; }
+    .brand-text .t-gold { color: var(--gold-light); }
+    .brand-text span.tagline { font-size: 9px; color: var(--gold); letter-spacing: 1px; display: block; }
+    .home-btn {
+      background: #131826;
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      color: #fff;
+      text-decoration: none;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .container {
+      max-width: 960px;
+      margin: 20px auto 40px;
+      padding: 0 14px;
+    }
+    .product-hero {
+      background: var(--card-white);
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1px solid #e2e8f0;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.07);
+      display: grid;
+      grid-template-columns: 1fr;
+    }
+    @media (min-width: 768px) {
+      .product-hero { grid-template-columns: 1fr 1fr; }
+    }
+    .media-box {
+      position: relative;
+      background: #090b10;
+      aspect-ratio: 1 / 1;
+    }
+    .media-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .badge-discount {
+      position: absolute;
+      bottom: 12px;
+      right: 12px;
+      background: #dc2626;
+      color: #fff;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 5px 10px;
+      border-radius: 8px;
+    }
+    .info-box {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .cat-tag {
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--gold-dark);
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+    .product-title { font-size: 24px; font-weight: 800; color: #090b10; margin-bottom: 8px; }
+    .product-desc { font-family: 'Hind Siliguri', sans-serif; font-size: 15px; color: #475569; margin-bottom: 14px; }
+    .features-list {
+      list-style: none;
+      margin-bottom: 18px;
+      font-family: 'Hind Siliguri', sans-serif;
+      font-size: 14.5px;
+      color: #1e293b;
+    }
+    .features-list li { margin-bottom: 6px; }
+    .price-row { display: flex; align-items: baseline; gap: 10px; margin-bottom: 18px; }
+    .price-main { font-size: 28px; font-weight: 800; color: #090b10; }
+    .price-old { font-size: 16px; color: #94a3b8; text-decoration: line-through; }
+    .cod-chip { font-size: 12px; font-weight: 700; color: #15803d; background: #dcfce7; padding: 4px 10px; border-radius: 6px; }
+    .order-card {
+      background: #10141f;
+      border: 1.5px solid var(--gold);
+      color: #fff;
+      border-radius: 20px;
+      padding: 20px;
+      margin-top: 24px;
+    }
+    .order-card h2 { font-size: 18px; color: var(--gold-light); margin-bottom: 10px; }
+    .cod-banner {
+      background: rgba(22, 163, 74, 0.16);
+      border: 1px solid rgba(34, 197, 94, 0.45);
+      color: #86efac;
+      padding: 9px 12px;
+      border-radius: 10px;
+      font-family: 'Hind Siliguri', sans-serif;
+      font-size: 13px;
+      margin-bottom: 14px;
+    }
+    .form-group { margin-bottom: 12px; }
+    .form-group label { display: block; font-family: 'Hind Siliguri', sans-serif; font-size: 13.5px; color: var(--text-muted-dark); margin-bottom: 4px; }
+    .form-control {
+      width: 100%;
+      background: #07090e;
+      border: 1px solid var(--border-dark);
+      border-radius: 10px;
+      padding: 10px 12px;
+      color: #fff;
+      font-size: 14px;
+      font-family: inherit;
+    }
+    .form-control:focus { outline: none; border-color: var(--gold); }
+    .qty-stepper { display: flex; align-items: center; gap: 10px; }
+    .qty-btn {
+      width: 38px; height: 38px; border-radius: 10px;
+      background: #1a2133; border: 1px solid var(--border-dark);
+      color: var(--gold-light); font-size: 18px; font-weight: 800; cursor: pointer;
+    }
+    .summary-card {
+      background: #07090e; border: 1px solid var(--border-dark);
+      border-radius: 12px; padding: 12px; margin: 14px 0; font-size: 13.5px;
+    }
+    .summary-row { display: flex; justify-content: space-between; margin-bottom: 6px; }
+    .summary-total { border-top: 1px dashed var(--border-dark); padding-top: 8px; margin-top: 6px; font-weight: 800; font-size: 15px; color: var(--gold-light); }
+    .btn-submit {
+      width: 100%;
+      background: linear-gradient(135deg, #e5c158 0%, #c99e32 52%, #a67c1e 100%);
+      color: #07090e;
+      border: none;
+      border-radius: 12px;
+      padding: 13px;
+      font-size: 15px;
+      font-weight: 800;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    footer {
+      background: var(--bg-dark);
+      color: var(--text-muted-dark);
+      text-align: center;
+      padding: 20px 14px;
+      font-size: 12px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <div class="top-bar">CASH ON DELIVERY ALL OVER BANGLADESH • ৭ দিনের রিপ্লেসমেন্ট গ্যারান্টি</div>
+  <header>
+    <div class="header-inner">
+      <div class="brand-text">
+        <h1>M <span class="t-gold">Varieties</span> Shop</h1>
+        <span class="tagline">PREMIUM GADGETS &amp; SMART VARIETIES</span>
+      </div>
+      <a href="index.html" class="home-btn">← সব প্রোডাক্ট</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="product-hero">
+      <div class="media-box">
+        <img src="jl-niva-ceramic-heater.jpg" data-attempt="0" onerror="handleImgFallback(this, 'jl-niva-ceramic-heater')" alt="JL NIVA Ceramic Heater" />
+        <span class="badge-discount">-19%</span>
+      </div>
+      <div class="info-box">
+        <span class="cat-tag">HEATERS &amp; KITCHEN • FEATURED</span>
+        <h1 class="product-title">JL NIVA Ceramic Heater</h1>
+        <p class="product-desc">জেএল নিভা সিরামিক রুম হিটার — শীতে দ্রুত ঘর গরম করার জন্য আধুনিক PTC সিরামিক হিটিং প্রযুক্তি।</p>
+        <ul class="features-list">
+          <li>✔ ফাস্ট PTC সিরামিক হিটিং সিস্টেম</li>
+          <li>✔ ওভারহিট সেফটি প্রোটেকশন</li>
+          <li>✔ কম বিদ্যুৎ খরচে কার্যকর তাপ</li>
+          <li>✔ ডেলিভারি ম্যানের সামনে চেক করে নেওয়ার সুবিধা</li>
+        </ul>
+        <div class="price-row">
+          <span class="price-main">৳2,850</span>
+          <span class="price-old">৳3,500</span>
+          <span class="cod-chip">✔ COD Available</span>
+        </div>
+        <a href="#orderSection" style="text-align:center; text-decoration:none; display:block;" class="btn-submit">এখনই অর্ডার করুন (Cash on Delivery) ↓</a>
+      </div>
+    </section>
+
+    <section class="order-card" id="orderSection">
+      <h2>সরাসরি অর্ডার করুন (Cash on Delivery)</h2>
+      <div class="cod-banner">✅ ১ টাকাও অগ্রিম লাগবে না — ডেলিভারি ম্যানের সামনে চেক করে টাকা দিন।</div>
+      <form id="orderForm" onsubmit="submitOrder(event)">
+        <div class="form-group">
+          <label>নির্বাচিত প্রোডাক্ট</label>
+          <input type="text" class="form-control" value="JL NIVA Ceramic Heater" readonly style="font-weight:700; color:var(--gold-light);" />
+        </div>
+        <div class="form-group">
+          <label>আপনার নাম *</label>
+          <input type="text" id="custName" class="form-control" placeholder="সম্পূর্ণ নাম লিখুন" required />
+        </div>
+        <div class="form-group">
+          <label>মোবাইল নম্বর *</label>
+          <input type="tel" id="custPhone" class="form-control" placeholder="01XXXXXXXXX" pattern="[0-9+]{11,14}" required />
+        </div>
+        <div class="form-group">
+          <label>ডেলিভারি এলাকা *</label>
+          <select id="deliveryArea" class="form-control" onchange="updateOrderSummary()">
+            <option value="130">ঢাকার বাইরে (ডেলিভারি চার্জ ৳130)</option>
+            <option value="70">ঢাকার ভিতরে (ডেলিভারি চার্জ ৳70)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>সম্পূর্ণ ঠিকানা *</label>
+          <textarea id="custAddress" class="form-control" rows="2" placeholder="বাড়ি/রোড নং, থানা, জেলা লিখুন" required></textarea>
+        </div>
+        <div class="form-group">
+          <label>পরিমাণ (Quantity)</label>
+          <div class="qty-stepper">
+            <button type="button" class="qty-btn" onclick="changeQty(-1)">−</button>
+            <input type="number" id="orderQty" class="form-control" value="1" min="1" max="20" style="text-align:center; font-weight:800;" onchange="updateOrderSummary()" oninput="updateOrderSummary()" />
+            <button type="button" class="qty-btn" onclick="changeQty(1)">+</button>
+          </div>
+        </div>
+        <div class="summary-card">
+          <div class="summary-row"><span>প্রোডাক্টের দাম:</span><span id="sumSubtotal">৳2,850</span></div>
+          <div class="summary-row"><span>ডেলিভারি চার্জ:</span><span id="sumDelivery">৳130</span></div>
+          <div class="summary-row summary-total"><span>সর্বমোট বিল (COD):</span><span id="sumTotal">৳2,980</span></div>
+        </div>
+        <button type="submit" id="submitOrderBtn" class="btn-submit">✅ কনফার্ম অর্ডার (Cash on Delivery)</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>© 2026 M Varieties Shop. All rights reserved. • Hotline: 01701-503642</footer>
+
+  <script>
+    const GOOGLE_SHEET_URL = "https://script.google.com/macros/s/AKfycbzU8E3HXUNauB2GvKAiRIjOSg7cKLhinl2GM93VRQctKVNbfrj0thAj9iH3hhTGHNytQg/exec";
+    const FORMSPREE_URL = "https://formspree.io/f/xrpkyakb";
+    const PRODUCT_NAME = "JL NIVA Ceramic Heater";
+    const PRODUCT_PRICE = 2850;
+
+    function handleImgFallback(imgEl, baseName) {
+      const exts = ['.jpg', '.png', '.jpeg', '.webp', '.JPG', '.PNG', '.JPEG'];
+      let attempt = parseInt(imgEl.getAttribute('data-attempt') || '0', 10);
+      attempt++;
+      if (attempt < exts.length) {
+        imgEl.setAttribute('data-attempt', attempt);
+        imgEl.src = baseName + exts[attempt];
+      } else {
+        imgEl.onerror = null;
+      }
+    }
+
+    function changeQty(delta) {
+      const input = document.getElementById("orderQty");
+      let val = parseInt(input.value) || 1;
+      input.value = Math.min(20, Math.max(1, val + delta));
+      updateOrderSummary();
+    }
+
+    function updateOrderSummary() {
+      const qty = Math.max(1, parseInt(document.getElementById("orderQty").value) || 1);
+      const delivery = parseInt(document.getElementById("deliveryArea").value) || 130;
+      const subtotal = PRODUCT_PRICE * qty;
+      document.getElementById("sumSubtotal").textContent = "৳" + subtotal.toLocaleString();
+      document.getElementById("sumDelivery").textContent = "৳" + delivery;
+      document.getElementById("sumTotal").textContent = "৳" + (subtotal + delivery).toLocaleString();
+    }
+
+    async function submitOrder(e) {
+      e.preventDefault();
+      const btn = document.getElementById("submitOrderBtn");
+      const orig = btn.innerHTML;
+      btn.disabled = true;
+      btn.innerHTML = "⏳ অর্ডার পাঠানো হচ্ছে...";
+
+      const name = document.getElementById("custName").value.trim();
+      const phone = document.getElementById("custPhone").value.trim();
+      const address = document.getElementById("custAddress").value.trim();
+      const qty = Math.max(1, parseInt(document.getElementById("orderQty").value) || 1);
+      const delivery = parseInt(document.getElementById("deliveryArea").value) || 130;
+      const areaText = delivery === 70 ? "ঢাকার ভিতরে" : "ঢাকার বাইরে";
+      const total = (PRODUCT_PRICE * qty) + delivery;
+
+      try {
+        await fetch(GOOGLE_SHEET_URL, {
+          method: "POST",
+          mode: "no-cors",
+          headers: { "Content-Type": "text/plain;charset=utf-8" },
+          body: JSON.stringify({ name, phone, address: areaText + " - " + address, product: PRODUCT_NAME, quantity: qty, total })
+        });
+        try {
+          await fetch(FORMSPREE_URL, {
+            method: "POST",
+            headers: { "Content-Type": "application/json", "Accept": "application/json" },
+            body: JSON.stringify({ "প্রোডাক্ট": PRODUCT_NAME, "পরিমাণ": qty + " টি", "কাস্টমারের নাম": name, "মোবাইল নম্বর": phone, "ডেলিভারি এলাকা": areaText, "সম্পূর্ণ ঠিকানা": address, "সর্বমোট বিল (COD)": "৳" + total })
+          });
+        } catch (fsErr) {}
+        alert("✅ আপনার অর্ডারটি সফলভাবে গ্রহণ করা হয়েছে! আমাদের প্রতিনিধি শীঘ্রই যোগাযোগ করবেন।");
+        document.getElementById("orderForm").reset();
+        updateOrderSummary();
+      } catch (err) {
+        alert("❌ ইন্টারনেট সংযোগে সমস্যা হয়েছে। অনুগ্রহ করে আবার চেষ্টা করুন।");
+      }
+      btn.disabled = false;
+      btn.innerHTML = orig;
+    }
+  </script>
+</body>
+</html>
